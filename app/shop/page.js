@@ -267,7 +267,7 @@ export default function ShopPage() {
 
       {/* Products Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pb-24">
-        {process.env.NODE_ENV === "development" && <NahiaraConsignmentPack />}
+        <NahiaraConsignmentPack />
         {loading ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {[...Array(6)].map((_, i) => (
